@@ -1,8 +1,14 @@
 - lake obstacle balance - different paths for Milo&KOS (2nd) - so its not to easy for KOS
 - prototype the level layout of the lake 
 - how shadow "spawn" in maze (1st)
-- perspective of backgrounds / elements to fit 2.5D
-- 
+- 2.5D ?!?!
+- perspective of backgrounds and elements to fit 2.5D (?!?)
+ 
+
+- how to keep the loser experience alive
+- how to tell the game goal so the player would want to keep playing
+
+
 
 
 
