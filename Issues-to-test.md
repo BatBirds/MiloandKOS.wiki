@@ -4,6 +4,7 @@
 - how shadow "spawn" in maze (1st)
 - 2.5D ?!?!
 - perspective of backgrounds and elements to fit 2.5D (?!?)
+- color bind Mode
  
 - invert screen colors in unity ?!?
 - how to keep the loser experience alive
