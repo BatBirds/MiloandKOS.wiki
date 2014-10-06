@@ -1,3 +1,4 @@
+- shadow - material and "texture"
 - lake obstacle balance - different paths for Milo&KOS (2nd) - so its not to easy for KOS
 - prototype the level layout of the lake 
 - how shadow "spawn" in maze (1st)
