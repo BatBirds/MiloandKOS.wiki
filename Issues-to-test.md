@@ -5,7 +5,7 @@
 - 2.5D ?!?!
 - perspective of backgrounds and elements to fit 2.5D (?!?)
  
-
+- invert screen colors in unity ?!?
 - how to keep the loser experience alive
 - how to tell the game goal so the player would want to keep playing
 
