@@ -5,7 +5,7 @@
 - 2.5D ?!?!
 - perspective of backgrounds and elements to fit 2.5D (?!?)
 - color bind Mode
- 
+- research on shading to fit best the idea of black&white with colored key items
 - invert screen colors in unity ?!?
 - how to keep the loser experience alive
 - how to tell the game goal so the player would want to keep playing
