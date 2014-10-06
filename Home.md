@@ -16,4 +16,4 @@ Second Level: [Lake Level](https://github.com/cristinaNiculescu/MiloandKOS/wiki/
 
 Third Level: [Industrial area Level](https://github.com/cristinaNiculescu/MiloandKOS/wiki/3.-Industrial-area-Level)
 
-Final Level: [Final Level](https://github.com/cristinaNiculescu/MiloandKOS/wiki/4.-Final-level-and-ending)
+Final Level: [Final Level](https://github.com/cristinaNiculescu/MiloandKOS/wiki/4.-Outro-level-and-ending)
