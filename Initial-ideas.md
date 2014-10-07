@@ -4,6 +4,8 @@ Milo is on his way home from school. He is incredibly afraid of shadows, and as 
 
 *The game can be considered as a quest to conquer and defeat one's fear.*
 
+*Possible release title: Sciophobia*
+
 Core mechanics/Core loops:
 
 Turn on/off light
