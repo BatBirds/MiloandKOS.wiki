@@ -25,3 +25,6 @@ When you are controlling KOS you have to avoid giant fireflies that will wake Mi
 KOS and Milo follow two different paths, Milo follows the lights around the edges while KOS sails his boat through the middle of the lake (further away from the lights).
 
 Items/Elements: Burning stick, Fire, Bat-bird (only shadow), Frog (shadow), Boats, Pier, Lake, Bridge, Firefly.
+
+Sketch of the level layout - not definitive:
+*insert picture here*
