@@ -2,6 +2,8 @@ Our Game:
 
 Milo is on his way home from school. He is incredibly afraid of shadows, and as his school also finishes just before the sun goes down he has to race to get home before dark. To get home he has to manoeuvre his way through several levels, a maze, a hostile pirate harbour, an alien invasion site, etc.? When Milo is running through the maze he is followed by his worst nemesis, the king of shadows (his own shadow). The King of Shadows turns into several different horror creatures, a scary evil shadow, a vicious viking, a vile minotaur, and a terrifying alien spawn creature with thousands of scary eyeballs.
 
+*The game can be considered as a quest to conquer and defeat one's fear.*
+
 Core mechanics/Core loops:
 
 Turn on/off light
