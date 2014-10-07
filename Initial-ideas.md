@@ -19,6 +19,9 @@ Milo’s turn: Run from the shadow, the shadow is chasing Milo. If the Shadow ca
 
 The Shadow’s turn: Race to his kingdom before Milo’s hypno-state ends. If Milo wakes up he takes over (cuz consciousness - ha ha :)).
 
+Possible Core Loops:
+![](https://github.com/cristinaNiculescu/MiloandKOS/blob/master/wikiImages/MiloPossbileLoops.png)
+
 Milo: 
 5-8 years old
 
