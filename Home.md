@@ -1,4 +1,5 @@
 Welcome to the MiloandKOS wiki!
+
 *game developed by **BatBirds***
 
 Here you can find information and documentation for: 
