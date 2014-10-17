@@ -4,7 +4,7 @@
 
 
 Controls and abilities
-- Milo :  move/run; jump; turn on light
+- Milo :  move/run; jump; turn on light (always ON)
 - KOS : move/drag; teleport; collect;
 
 
