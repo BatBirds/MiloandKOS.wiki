@@ -37,3 +37,9 @@ Final boss is the one you are not playing, yourself!
 Characters: ? transforming
 Core loops: ? balance?!!!!!!
 Final Battle: ?
+
+
+
+Color choices: 
+fff600 - yellow
+0008ff - dark blue
